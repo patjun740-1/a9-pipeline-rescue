@@ -144,6 +144,8 @@ jobs:
 
   release:
     name: Release
+    permissions:
+      contents: write
     needs: deploy-prod
     runs-on: ubuntu-latest
     steps:
